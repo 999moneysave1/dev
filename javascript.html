@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JavaScript - Interview Q&A</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Shared Navbar -->
+    <div id="app-navbar"></div>
+
+    <!-- Main Content -->
+    <main class="container-fluid px-3 px-md-4 py-3">
+        <!-- Page Header, Category Filters & Search Info -->
+        <div id="app-header"></div>
+
+        <!-- Accordion Container -->
+        <div class="accordion accordion-flush shadow-sm rounded overflow-hidden" id="accordionFlushExample"></div>
+
+        <!-- Empty Search State -->
+        <div id="no-results" class="text-center py-5 d-none">
+            <h5 class="text-muted">No matching questions found!</h5>
+            <p class="text-secondary small">Try searching with a different keyword or reset the filter.</p>
+            <button class="btn btn-sm btn-outline-primary" onclick="resetFilters()">Reset Search</button>
+        </div>
+    </main>
+
+    <!-- Scroll to Top Button -->
+    <button onclick="topFunction()" id="myBtn" title="Go to top">&#8679; Top</button>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <!-- JavaScript Questions Data -->
+    <script src="js-data.js"></script>
+
+    <!-- Common Reusable Logic -->
+    <script src="app.js"></script>
+</body>
+
+</html>
