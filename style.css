@@ -190,3 +190,11 @@ mark.search-highlight {
     color: #fff;
     transform: translateY(-2px);
 }
+
+#tp-horizontal-strip .tp-inline-code {
+    color: #e83e8c;
+    background: rgba(232, 62, 140, 0.12);
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-family: Consolas, Monaco, monospace;
+}
