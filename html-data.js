@@ -104,6 +104,15 @@ var QA_DATA = [
         `
     },
     {
+    category: "HR & Closing",
+    question: "Why should I hire you?",
+    answer: `
+        <p>
+            You should hire me because I bring both technical skills and real patience for teaching. I have a B.Tech in Computer Science, hands-on web development knowledge across frontend, backend, and databases, and experience working with teams at Concentrix and ClairTree Solutions. In class, I explain tough topics in simple steps using tools like ZoomIt, ShareX, and a custom wheel spinner so students stay engaged. I also stay calm with slow learners and handle parents politely. Plus, I am an immediate joiner, so I can start contributing right away.
+        </p>
+    `
+},
+    {
         category: "Teaching Style",
         question: "How do you teach students, and what tools do you use?",
         answer: `
